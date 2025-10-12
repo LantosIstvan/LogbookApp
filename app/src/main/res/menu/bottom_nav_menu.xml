@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_logbook"
+        android:icon="@drawable/outline_book_ribbon_24"
+        android:title="@string/logbook" />
+
+    <item
+        android:id="@+id/navigation_new_flight"
+        android:icon="@drawable/outline_list_alt_add_24"
+        android:title="@string/new_flight" />
+
+    <item
+        android:id="@+id/navigation_aircrafts"
+        android:icon="@drawable/outline_plane_contrails_24"
+        android:title="@string/aircraft" />
+
+    <item
+        android:id="@+id/navigation_profile"
+        android:icon="@drawable/outline_person_24"
+        android:title="@string/profile" />
+
+</menu>
