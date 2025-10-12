@@ -1,4 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="aircraft_type_options">
+        <item>airplane</item>
+        <item>sailplane</item>
+        <item>other</item>
+    </string-array>
 
+    <string-array name="launch_method_options">
+        <item>winch</item>
+        <item>aerotow</item>
+        <item>self_launch</item>
+        <item>bungee_launch</item>
+        <item>car_tow</item>
+    </string-array>
 </resources>
