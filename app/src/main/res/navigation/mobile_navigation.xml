@@ -1,6 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <navigation xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:id="@+id/mobile_navigation">
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/mainActivity">
 
+    <activity
+        android:id="@+id/mainActivity"
+        android:name="hu.nje.logbookapp.MainActivity"
+        android:label="activity_main"
+        tools:layout="@layout/activity_main" />
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="hu.nje.logbookapp.ui.profile.ProfileFragment"
+        android:label="fragment_profile"
+        tools:layout="@layout/fragment_profile" />
+    <fragment
+        android:id="@+id/newFlightFragment"
+        android:name="hu.nje.logbookapp.ui.newflight.NewFlightFragment"
+        android:label="fragment_new_flight"
+        tools:layout="@layout/fragment_new_flight" />
+    <fragment
+        android:id="@+id/aircraftFragment"
+        android:name="hu.nje.logbookapp.ui.aircraft.AircraftFragment"
+        android:label="fragment_aircraft"
+        tools:layout="@layout/fragment_aircraft" />
+    <fragment
+        android:id="@+id/logbookFragment"
+        android:name="hu.nje.logbookapp.ui.logbook.LogbookFragment"
+        android:label="fragment_logbook"
+        tools:layout="@layout/fragment_logbook" />
 </navigation>
