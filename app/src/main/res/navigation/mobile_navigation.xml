@@ -30,4 +30,9 @@
         android:name="hu.nje.logbookapp.ui.logbook.LogbookFragment"
         android:label="fragment_logbook"
         tools:layout="@layout/fragment_logbook" />
+    <fragment
+        android:id="@+id/addAircraftFragment"
+        android:name="hu.nje.logbookapp.ui.aircraft.AddAircraftFragment"
+        android:label="fragment_add_aircraft"
+        tools:layout="@layout/fragment_add_aircraft" />
 </navigation>
