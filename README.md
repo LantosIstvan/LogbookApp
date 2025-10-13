@@ -125,4 +125,3 @@ Amikor teljesen elkészültél a feladattal, a GitLab felületén jelezned kell,
 3.  A **"Target branch"** mindig a `master` legyen.
 4.  Adj egy címet és egy rövid leírást az MR-nek, majd jelöld ki a megfelelő kollégát a kód felülvizsgálatára (Reviewer).
 5.  A megbeszélés és az esetleges javítások az MR felületén zajlanak. Amint elfogadásra került, a kódodat beolvasztjuk a `master` ágba.
-```
