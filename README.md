@@ -72,7 +72,7 @@ git checkout newflight
 
 Ezzel átkerültél a saját fejlesztési ágadra. Innentől minden változtatás, amit elmentesz, csak ezen a branch-en fog megjelenni.
 
-### 2. Frissítsd a branch-edet a legújabb `master`-ről (MINDIG ITT KEZDD!)
+#### 2. Frissítsd a branch-edet a legújabb `master`-ről (MINDIG ITT KEZDD!)
 
 Mielőtt bármilyen kódolásba kezdenél, elengedhetetlen, hogy a saját branch-edet naprakész állapotba hozd a `master` ág legfrissebb változásaival. Ezzel biztosítod, hogy a legújabb kóddal dolgozol, és elkerülöd a későbbi konfliktusokat.
 
@@ -90,11 +90,11 @@ git merge origin/master
 
 Ha a `merge` parancs lefut hiba nélkül, a branch-ed naprakész. Ha **konfliktust** jelez, a Git a fájlokban jelöli a problémás részeket, amiket kézzel kell javítanod. A javítás után a git add . és git commit parancsokkal fejezd be a merge-öt.
 
-### 3. Dolgozz a kódon
+#### 3. Dolgozz a kódon
 
 Most, hogy a branch-ed naprakész, írd meg a kódot, fejleszd le a funkciót. Ments gyakran!
 
-### 4. Mentsd el a változtatásaidat (Commit)
+#### 4. Mentsd el a változtatásaidat (Commit)
 
 Ha elértél egy logikai egységet, készíts egy `commit`-ot.
 
@@ -106,7 +106,7 @@ git add .
 git commit -m "New flight űrlap implementálása (adapter+fragment)"
 ```
 
-### 5. Töltsd fel a munkádat a GitLab-re (Push)
+#### 5. Töltsd fel a munkádat a GitLab-re (Push)
 
 Amikor fel akarod tölteni a munkádat a központi repository-ba, használd a `push` parancsot.
 
@@ -117,7 +117,7 @@ git push
 
 Ezzel a `master` ág nem változik, csak a te saját ágad frissül a GitLab-en.
 
-### 6. Nyiss egy Merge Request-et (MR)
+#### 6. Nyiss egy Merge Request-et (MR)
 
 Amikor teljesen elkészültél a feladattal, a GitLab felületén jelezned kell, hogy a kódod készen áll a beolvasztásra.
 1.  Menj a projekt GitLab oldalára. Gyakran fel is ajánlja egy sárga sávban, hogy hozz létre egy MR-t a frissen feltöltött branch-edből.
