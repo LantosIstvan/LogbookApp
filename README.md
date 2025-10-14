@@ -64,7 +64,7 @@ cd LogbookApp
 
 # https://gitlab.com/Baloghger
 git checkout aircrafts
-# TODO
+# https://gitlab.com/bubicsbence
 git checkout profile
 # TODO
 git checkout newflight
