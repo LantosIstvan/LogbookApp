@@ -10,6 +10,9 @@ import androidx.room.Room;
 import androidx.room.RoomDatabase;
 import androidx.sqlite.db.SupportSQLiteDatabase;
 
+import hu.nje.logbookapp.data.daos.AircraftDao;
+import hu.nje.logbookapp.data.daos.FlightLogsDao;
+import hu.nje.logbookapp.data.daos.ProfileDao;
 import hu.nje.logbookapp.data.entities.Aircraft;
 import hu.nje.logbookapp.data.entities.FlightLogs;
 import hu.nje.logbookapp.data.entities.Profile;
@@ -26,7 +29,9 @@ public abstract class LogbookDatabase extends RoomDatabase {
     private static volatile LogbookDatabase INSTANCE;
     private static final ExecutorService DB_EXECUTOR = Executors.newSingleThreadExecutor();
 
-    // TODO
+    public abstract AircraftDao aircraftDao();
+    public abstract FlightLogsDao flightLogsDao();
+    public abstract ProfileDao profileDao();
 
     public static LogbookDatabase getDatabase(final Context context) {
         if (INSTANCE == null) {

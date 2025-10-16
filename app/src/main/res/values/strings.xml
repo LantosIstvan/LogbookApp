@@ -1,10 +1,21 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="app_name">LogbookApp</string>
-    <!-- TODO: Remove or change this placeholder text -->
-
-    <string name="hello_blank_fragment">Hello blank fragment</string>
-    <string name="logbook">Logbook</string>
-    <string name="new_flight">New flight</string>
     <string name="aircraft" tools:ignore="Typos">Aircrafts</string>
+    <string name="app_name">LogbookApp</string>
+    <string name="ato_fmt">ATO: %1$s</string>
+    <string name="cannot_delete_in_use">This item cannot be deleted because it is in use.</string>
+    <string name="delete">Delete</string>
+    <string name="deleted">Deleted</string>
+    <string name="dep_arr_fmt">Departure: %1$s\nArrival: %2$s</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="hours_short">h</string>
+    <string name="launch_method_fmt">Launch method: %1$s</string>
+    <string name="logbook">Logbook</string>
+    <string name="minutes_short">min</string>
+    <string name="new_flight">New flight</string>
     <string name="profile">Profile</string>
+    <string name="sort_latest">Newest (DESC)</string>
+    <string name="sort_oldest">Oldest (ASC)</string>
+    <string name="total_flight_time">Total flight time:</string>
+    <string name="trainer_fmt">Trainer pilot: %1$s</string>
+    <string name="unexpected_error">An unexpected error occurred.</string>
 </resources>
