@@ -31,6 +31,8 @@ Android Studio-ból:
 
 ## Fejlesztési Folyamat (Git Workflow)
 
+> Mielőtt a git parancs használhatóvá válik a kód le- és feltöltésére Gitlab-ra, kövesd végig ezt a leírást a privát/publikus kulcsok legenerálására és hogyan kell hozzáadni őket Gitlab-hoz: https://docs.gitlab.com/user/ssh/
+
 A célunk, hogy a `master` ág mindig a stabil, működő kódot tartalmazza, a fejlesztés pedig átlátható és követhető legyen.
 
 Mindenki a saját, előre létrehozott fejlesztési ágán (`branch`-én) dolgozik. A kész kód csak felülvizsgálat után, egy **Merge Request** (beolvasztási kérelem) segítségével kerülhet be a `master` ágba, melyet ezen repó tulajdonosa végzi majd el.
