@@ -140,8 +140,11 @@ git config --global diff.tool meld
 
 # Meld beállítása mergetool-ként (egyesítő eszköz):
 git config --global merge.tool meld
+```
 
-# Alapértelmezetten a `git difftool` és `git mergetool` minden fájlnál rákérdez, hogy elindítsa-e az eszközt. Ezt kikapcsolhatod a kényelem érdekében, de erősen javasolt bekapcsolva hagyni:
+Alapértelmezetten a `git difftool` és `git mergetool` minden fájlnál rákérdez, hogy elindítsa-e az eszközt. Ezt kikapcsolhatod a kényelem érdekében, de **erősen javasolt bekapcsolva hagyni**:
+
+```sh
 git config --global difftool.prompt false
 git config --global mergetool.prompt false
 ```
@@ -154,7 +157,7 @@ git difftool master..profile
 git difftool master..newflight
 ```
 
-# Könyvtárszintű összehasonlítás Meld-el (ajánlott):
+#### Könyvtárszintű összehasonlítás Meld-el (ajánlott):
 
 ```sh
 git difftool -d master aircrafts
