@@ -22,14 +22,14 @@ public interface ProfileDao {
     @Transaction
     default void upsertProfile(Profile profile) {
         Profile normalized = new Profile(
-            0,
-            profile.getFirstName(),
-            profile.getLastName(),
-            profile.getBirthDate(),
-            profile.getAddress(),
-            profile.getPhoneNumber(),
-            profile.getEmail(),
-            profile.getProfilePictureUri()
+                0,
+                profile.getFirstName(),
+                profile.getLastName(),
+                profile.getBirthDate(),
+                profile.getAddress(),
+                profile.getPhoneNumber(),
+                profile.getEmail(),
+                profile.getProfilePictureUri()
         );
         upsertSingle(normalized);
     }

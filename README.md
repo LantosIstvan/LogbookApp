@@ -121,7 +121,7 @@ Ezzel a `master` ág nem változik, csak a te saját ágad frissül a GitLab-en.
 
 #### 6. Nyiss egy Merge Request-et (MR)
 
-**FIGYELEM! Ezt a lépést kihagyhatjátok, mert repó tulajként én is be tudom merge-elni a kódot a branch-eitekből.**
+**FIGYELEM! Ezt a lépést kihagyhatjátok, mert repó tulajként én is be tudom merge-elni a kódot a branch-ekből.**
 
 Amikor teljesen elkészültél a feladattal, a GitLab felületén jelezned kell, hogy a kódod készen áll a beolvasztásra.
 1.  Menj a projekt GitLab oldalára. Gyakran fel is ajánlja egy sárga sávban, hogy hozz létre egy MR-t a frissen feltöltött branch-edből.
