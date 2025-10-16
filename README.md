@@ -153,3 +153,11 @@ git difftool master..aircrafts
 git difftool master..profile
 git difftool master..newflight
 ```
+
+# Könyvtárszintű összehasonlítás Meld-el (ajánlott):
+
+```sh
+git difftool -d master aircrafts
+git difftool -d master profile
+git difftool -d master newflight
+```
