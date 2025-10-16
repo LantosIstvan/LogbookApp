@@ -119,9 +119,29 @@ Ezzel a `master` ág nem változik, csak a te saját ágad frissül a GitLab-en.
 
 #### 6. Nyiss egy Merge Request-et (MR)
 
+**FIGYELEM! Ezt a lépést kihagyhatjátok, mert repó tulajként én is be tudom merge-elni a kódot a branch-eitekből.**
+
 Amikor teljesen elkészültél a feladattal, a GitLab felületén jelezned kell, hogy a kódod készen áll a beolvasztásra.
 1.  Menj a projekt GitLab oldalára. Gyakran fel is ajánlja egy sárga sávban, hogy hozz létre egy MR-t a frissen feltöltött branch-edből.
 2.  Az **"Source branch"** legyen a te ágad (pl. `aircrafts|profile|newflight`).
 3.  A **"Target branch"** mindig a `master` legyen.
 4.  Adj egy címet és egy rövid leírást az MR-nek, majd jelöld ki a megfelelő kollégát a kód felülvizsgálatára (Reviewer).
 5.  A megbeszélés és az esetleges javítások az MR felületén zajlanak. Amint elfogadásra került, a kódodat beolvasztjuk a `master` ágba.
+
+### Git Merge Meld-el
+
+A [Meld](https://gnome.pages.gitlab.gnome.org/meld/) egy kiváló cross-platform program, amelyet be lehet állítani `git difftool` vagy `git mergetool`-nak is.
+
+Telepítsétek fel a fenti linkről, majd adjátok hozzá a környezeti változókhoz (Path).
+
+```sh
+# Meld beállítása difftool-ként (összehasonlító eszköz):
+git config --global diff.tool meld
+
+# Meld beállítása mergetool-ként (egyesítő eszköz):
+git config --global merge.tool meld
+
+# Alapértelmezetten a `git difftool` és `git mergetool` minden fájlnál rákérdez, hogy elindítsa-e az eszközt. Ezt kikapcsolhatod a kényelem érdekében:
+git config --global difftool.prompt false
+git config --global mergetool.prompt false
+```
