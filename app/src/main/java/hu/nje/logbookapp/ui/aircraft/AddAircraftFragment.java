@@ -1,48 +1,69 @@
 package hu.nje.logbookapp.ui.aircraft;
 
+import android.database.sqlite.SQLiteConstraintException;
 import android.os.Bundle;
-
-import androidx.fragment.app.Fragment;
-
+import android.text.TextUtils;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.fragment.app.Fragment;
+import androidx.navigation.fragment.NavHostFragment;
+import com.google.android.material.snackbar.Snackbar;
 
 import hu.nje.logbookapp.R;
+import hu.nje.logbookapp.data.LogbookDatabase;
+import hu.nje.logbookapp.data.daos.AircraftDao;
+import hu.nje.logbookapp.data.entities.Aircraft;
+import hu.nje.logbookapp.databinding.FragmentAddAircraftBinding;
 
 public class AddAircraftFragment extends Fragment {
-    private static final String ARG_PARAM1 = "param1";
-    private static final String ARG_PARAM2 = "param2";
+    private AircraftDao dao;
+    private FragmentAddAircraftBinding binding;
 
-    private String mParam1;
-    private String mParam2;
-
-    public AddAircraftFragment() {
-        // Required empty public constructor
-    }
-
-    public static AddAircraftFragment newInstance(String param1, String param2) {
-        AddAircraftFragment fragment = new AddAircraftFragment();
-        Bundle args = new Bundle();
-        args.putString(ARG_PARAM1, param1);
-        args.putString(ARG_PARAM2, param2);
-        fragment.setArguments(args);
-        return fragment;
+    @Nullable
+    @Override
+    public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
+        binding = FragmentAddAircraftBinding.inflate(inflater, container, false);
+        return binding.getRoot();
     }
 
     @Override
-    public void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        if (getArguments() != null) {
-            mParam1 = getArguments().getString(ARG_PARAM1);
-            mParam2 = getArguments().getString(ARG_PARAM2);
-        }
+    public void onViewCreated(@NonNull View v, @Nullable Bundle savedInstanceState) {
+        super.onViewCreated(v, savedInstanceState);
+        dao = LogbookDatabase.getDatabase(requireContext()).aircraftDao();
+
+        // TYPE legördülő (airplane, sailplane, other)
+        binding.etType.setSimpleItems(getResources().getStringArray(R.array.aircraft_type_options));
+        binding.btnSave.setOnClickListener(b -> {
+            String reg   = binding.etRegistration.getText() != null ? binding.etRegistration.getText().toString().trim() : "";
+            String model = binding.etModel.getText() != null ? binding.etModel.getText().toString().trim() : "";
+            String type  = binding.etType.getText() != null ? binding.etType.getText().toString().trim() : "";
+
+            // @NonNull entitás mezők kötelező kitöltése a form-ban
+            boolean hasError = false;
+            if (TextUtils.isEmpty(reg))   { binding.etRegistration.setError(getString(R.string.required)); hasError = true; }
+            if (TextUtils.isEmpty(model)) { binding.etModel.setError(getString(R.string.required)); hasError = true; }
+            if (TextUtils.isEmpty(type))  { binding.etType.setError(getString(R.string.required)); hasError = true; }
+            if (hasError) return;
+
+            try {
+                dao.insertSingle(new Aircraft(reg, model, type));
+                NavHostFragment.findNavController(this).navigateUp();
+            } catch (SQLiteConstraintException dup) {
+                Snackbar.make(v, getString(R.string.aircraft_registration_conflict), Snackbar.LENGTH_LONG).show();
+            } catch (IllegalStateException mainThreadErr) {
+                Snackbar.make(v, getString(R.string.room_mainthread_blocked), Snackbar.LENGTH_LONG).show();
+            } catch (Exception ex) {
+                Snackbar.make(v, getString(R.string.unexpected_error), Snackbar.LENGTH_LONG).show();
+            }
+        });
     }
 
     @Override
-    public View onCreateView(LayoutInflater inflater, ViewGroup container,
-                             Bundle savedInstanceState) {
-        // Inflate the layout for this fragment
-        return inflater.inflate(R.layout.fragment_add_aircraft, container, false);
+    public void onDestroyView() {
+        super.onDestroyView();
+        binding = null;
     }
 }
