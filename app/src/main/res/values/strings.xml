@@ -1,9 +1,9 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Logbook App</string>
     <string name="add_aircraft">Add aircraft</string>
     <string name="aircraft" tools:ignore="Typos">Aircrafts</string>
     <string name="aircraft_delete_blocked_has_flights">This aircraft cannot be deleted because there are flights linked to it.</string>
     <string name="aircraft_registration_conflict">An aircraft with this registration already exists.</string>
-    <string name="app_name">Logbook App</string>
     <string name="arrival_airport">Arrival airport</string>
     <string name="arrival_datetime_hint">Arrival</string>
     <string name="ato">ATO</string>
