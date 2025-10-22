@@ -30,10 +30,10 @@ public class MainActivity extends AppCompatActivity {
         setSupportActionBar(binding.toolbar);
 
         appBarConfiguration = new AppBarConfiguration.Builder(
-                R.id.navigation_logbook,
-                R.id.navigation_new_flight,
-                R.id.navigation_aircrafts,
-                R.id.navigation_profile
+            R.id.navigation_logbook,
+            R.id.navigation_new_flight,
+            R.id.navigation_aircrafts,
+            R.id.navigation_profile
         ).build();
 
         NavHostFragment navHostFragment = (NavHostFragment) getSupportFragmentManager()

@@ -8,26 +8,34 @@
     <fragment
         android:id="@+id/navigation_logbook"
         android:name="hu.nje.logbookapp.ui.logbook.LogbookFragment"
-        android:label="fragment_logbook"
-        tools:layout="@layout/fragment_logbook" />
+        android:label="@string/logbook"
+        tools:layout="@layout/fragment_logbook">
+        <action
+            android:id="@+id/action_navigation_logbook_to_NewFlightFragment"
+            app:destination="@id/navigation_new_flight" />
+    </fragment>
     <fragment
         android:id="@+id/navigation_new_flight"
         android:name="hu.nje.logbookapp.ui.newflight.NewFlightFragment"
-        android:label="fragment_new_flight"
+        android:label="@string/new_flight"
         tools:layout="@layout/fragment_new_flight" />
     <fragment
         android:id="@+id/navigation_aircrafts"
         android:name="hu.nje.logbookapp.ui.aircraft.AircraftFragment"
-        android:label="fragment_aircraft"
-        tools:layout="@layout/fragment_aircraft" />
+        android:label="@string/aircraft"
+        tools:layout="@layout/fragment_aircraft">
+        <action
+            android:id="@+id/action_navigation_aircrafts_to_addAircraftFragment"
+            app:destination="@id/navigation_add_aircraft" />
+    </fragment>
     <fragment
         android:id="@+id/navigation_add_aircraft"
         android:name="hu.nje.logbookapp.ui.aircraft.AddAircraftFragment"
-        android:label="fragment_add_aircraft"
+        android:label="@string/add_aircraft"
         tools:layout="@layout/fragment_add_aircraft" />
     <fragment
         android:id="@+id/navigation_profile"
         android:name="hu.nje.logbookapp.ui.profile.ProfileFragment"
-        android:label="fragment_profile"
+        android:label="@string/profile"
         tools:layout="@layout/fragment_profile" />
 </navigation>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Ha a chip ki van választva, a szöveg legyen fehér -->
+    <item android:color="@color/white" android:state_checked="true"/>
+    <!-- Alapértelmezett állapotban a szöveg legyen sötétkék -->
+    <item android:color="@color/dark_blue"/>
+</selector>

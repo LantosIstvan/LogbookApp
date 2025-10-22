@@ -3,7 +3,60 @@
     <style name="Base.Theme.LogbookApp" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Customize your light theme here. -->
         <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+        <!-- <item name="coordinatorLayoutStyle">@style/AppTheme.CoordinatorLayout</item> -->
+        <item name="preferenceFragmentStyle">@style/AppTheme.FragmentContainerView</item>
+        <item name="toolbarStyle">@style/AppTheme.Toolbar</item>
+        <item name="bottomNavigationStyle">@style/AppTheme.BottomNavigationView</item>
+        <item name="materialButtonStyle">@style/AppTheme.Button</item>
+        <item name="floatingActionButtonStyle">@style/AppTheme.FloatingActionButton</item>
+        <item name="materialCalendarTheme">@style/AppTheme.MaterialCalendar</item>
+        <item name="chipStyle">@style/AppTheme.Chip</item>
     </style>
 
     <style name="Theme.LogbookApp" parent="Base.Theme.LogbookApp" />
+
+    <!-- Aviation theme -->
+    <style name="AppTheme.CoordinatorLayout" parent="Widget.Support.CoordinatorLayout">
+        <item name="android:background">@color/dark_blue</item>
+    </style>
+    <style name="AppTheme.FragmentContainerView" parent="PreferenceFragment">
+        <item name="android:background">@color/white</item>
+    </style>
+    <style name="AppTheme.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/dark_blue</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="titleTextColor">@color/white</item>
+        <item name="navigationIconTint">@color/white</item><!-- TODO -->
+    </style>
+    <style name="AppTheme.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/dark_blue</item>
+        <item name="itemActiveIndicatorStyle">@style/AppTheme.BottomNavigationView.ActiveIndicator</item>
+        <item name="itemIconTint">@color/bottom_nav_item_color</item>
+        <item name="itemTextColor">@color/white</item>
+    </style>
+    <style name="AppTheme.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:backgroundTint">@color/dark_blue</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">64dp</item>
+    </style>
+    <style name="AppTheme.FloatingActionButton" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/dark_blue</item>
+        <item name="tint">@color/white</item>
+    </style>
+    <style name="AppTheme.MaterialCalendar" parent="ThemeOverlay.Material3.MaterialCalendar">
+        <item name="colorPrimary">@color/dark_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/dark_blue</item>
+    </style>
+    <style name="AppTheme.Chip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="chipBackgroundColor">@color/chip_background_color</item>
+        <item name="android:textColor">@color/chip_text_color</item>
+        <item name="chipStrokeColor">@color/dark_blue</item>
+        <item name="chipStrokeWidth">1dp</item>
+    </style>
+    <!-- Aviation theme Styles -->
+    <style name="AppTheme.BottomNavigationView.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/white</item>
+    </style>
 </resources>

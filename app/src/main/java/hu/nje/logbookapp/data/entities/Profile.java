@@ -30,14 +30,14 @@ public class Profile {
     private String profilePictureUri;
 
     public Profile(
-            int id,
-            String firstName,
-            String lastName,
-            long birthDate,
-            String address,
-            String phoneNumber,
-            String email,
-            String profilePictureUri
+        int id,
+        String firstName,
+        String lastName,
+        long birthDate,
+        String address,
+        String phoneNumber,
+        String email,
+        String profilePictureUri
     ) {
         this.id = id;
         this.firstName = firstName;

@@ -22,14 +22,14 @@ public class DatabaseInitializer {
     private void insertProfile() {
         database.profileDao().ensureProfileExists();
         database.profileDao().upsertProfile(new Profile(
-                0,
-                "Teszt",
-                "Elek",
-                (now - 36L * 365 * 24 * 60 * 60 * 1000L), // -36 év
-                "6078 Jakabszállás, Reptéri út 1.",
-                "+36201231234",
-                "teszt.elek@domain.com",
-                ""
+            0,
+            "Teszt",
+            "Elek",
+            (now - 36L * 365 * 24 * 60 * 60 * 1000L), // -36 év
+            "6078 Jakabszállás, Reptéri út 1.",
+            "+36201231234",
+            "teszt.elek@domain.com",
+            ""
         ));
     }
 
@@ -47,51 +47,51 @@ public class DatabaseInitializer {
 
     private void insertFlightLogs() {
         database.flightLogsDao().insert(new FlightLogs(
-                0,
-                "HA-CTI",
-                "Mészi Air Service Kft.",
-                (now - 90 * 60_000L), // -1.5 óra
-                (now - 30 * 60_000L), // -0.5 óra
-                "LHJK",
-                "LHBP",
-                "self_launch",
-                ""
+            0,
+            "HA-CTI",
+            "Mészi Air Service Kft.",
+            (now - 90 * 60_000L), // -1.5 óra
+            (now - 30 * 60_000L), // -0.5 óra
+            "LHJK",
+            "LHBP",
+            "self_launch",
+            ""
         ));
 
         database.flightLogsDao().insert(new FlightLogs(
-                0,
-                "HA-CTI",
-                "Mészi Air Service Kft.",
-                (now - 240 * 60_000L), // -4 óra
-                (now - 120 * 60_000L), // -2 óra
-                "LHJK",
-                "LHDC",
-                "self_launch",
-                "Mészi"
+            0,
+            "HA-CTI",
+            "Mészi Air Service Kft.",
+            (now - 240 * 60_000L), // -4 óra
+            (now - 120 * 60_000L), // -2 óra
+            "LHJK",
+            "LHDC",
+            "self_launch",
+            "Mészi"
         ));
 
         database.flightLogsDao().insert(new FlightLogs(
-                0,
-                "HA-5562",
-                "Kecskemét és Vidéke Aero Club",
-                (now - 60 * 60_000L), // -1 óra
-                (now - 30 * 60_000L), // -0.5 óra
-                "LHJK",
-                "LHJK",
-                "winch",
-                "Fimot"
+            0,
+            "HA-5562",
+            "Kecskemét és Vidéke Aero Club",
+            (now - 60 * 60_000L), // -1 óra
+            (now - 30 * 60_000L), // -0.5 óra
+            "LHJK",
+            "LHJK",
+            "winch",
+            "Fimot"
         ));
 
         database.flightLogsDao().insert(new FlightLogs(
-                0,
-                "HA-5562",
-                "Kecskemét és Vidéke Aero Club",
-                (now - 1440 * 60_000L), // -24 óra
-                (now - 1410 * 60_000L), // -23.5 óra
-                "LHJK",
-                "LHJK",
-                "winch",
-                "Zsiga"
+            0,
+            "HA-5562",
+            "Kecskemét és Vidéke Aero Club",
+            (now - 1440 * 60_000L), // -24 óra
+            (now - 1410 * 60_000L), // -23.5 óra
+            "LHJK",
+            "LHJK",
+            "winch",
+            "Zsiga"
         ));
     }
 }

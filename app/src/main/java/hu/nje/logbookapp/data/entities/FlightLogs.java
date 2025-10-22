@@ -8,17 +8,17 @@ import androidx.room.Index;
 import androidx.room.PrimaryKey;
 
 @Entity(
-        tableName = "flight_logs",
-        foreignKeys = @ForeignKey(
-                entity = Aircraft.class,
-                parentColumns = "registration",
-                childColumns = "aircraft_registration",
-                onDelete = ForeignKey.RESTRICT
-        ),
-        indices = {
-                @Index("aircraft_registration"),
-                @Index("departure_date")
-        }
+    tableName = "flight_logs",
+    foreignKeys = @ForeignKey(
+        entity = Aircraft.class,
+        parentColumns = "registration",
+        childColumns = "aircraft_registration",
+        onDelete = ForeignKey.RESTRICT
+    ),
+    indices = {
+        @Index("aircraft_registration"),
+        @Index("departure_date")
+    }
 )
 public class FlightLogs {
     @PrimaryKey(autoGenerate = true)
@@ -51,15 +51,15 @@ public class FlightLogs {
     private String trainerPilotName;
 
     public FlightLogs(
-            int id,
-            @NonNull String aircraftRegistration,
-            String ato,
-            @NonNull long departureDate,
-            long arrivalDate,
-            @NonNull String departureAirport,
-            String arrivalAirport,
-            String launchMethod,
-            String trainerPilotName
+        int id,
+        @NonNull String aircraftRegistration,
+        String ato,
+        @NonNull long departureDate,
+        long arrivalDate,
+        @NonNull String departureAirport,
+        String arrivalAirport,
+        String launchMethod,
+        String trainerPilotName
     ) {
         this.id = id;
         this.aircraftRegistration = aircraftRegistration;

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Ha a chip ki van választva (checked), a háttér legyen sötétkék -->
+    <item android:color="@color/dark_blue" android:state_checked="true"/>
+    <!-- Alapértelmezett állapotban legyen átlátszó (csak a körvonal látszik majd) -->
+    <item android:color="@android:color/transparent"/>
+</selector>
