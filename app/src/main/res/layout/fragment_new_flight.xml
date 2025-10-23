@@ -1,14 +1,107 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    tools:context=".ui.newflight.NewFlightFragment">
+    android:layout_height="match_parent">
 
-    <!-- TODO: Update blank fragment layout -->
-    <TextView
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:text="New flight fragment" />
+        android:layout_height="wrap_content">
 
-</FrameLayout>
+        <Spinner
+            android:id="@+id/spAircraft"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etDepartureAirport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/departure_airport"
+            android:inputType="textCapCharacters"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/etArrivalAirport"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/arrival_airport"
+            android:inputType="textCapCharacters"
+            android:layout_marginTop="12dp" />
+
+        <!-- Dátum + idő (yyyy-MM-dd HH:mm) csak pickerrel -->
+        <EditText
+            android:id="@+id/etDeparture"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/departure_datetime_hint"
+            android:focusable="false"
+            android:clickable="true"
+            android:inputType="none"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/etArrival"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/arrival_datetime_hint"
+            android:focusable="false"
+            android:clickable="true"
+            android:inputType="none"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/etAto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/ato"
+            android:layout_marginTop="12dp" />
+
+        <!-- LAUNCH METHOD legördülő -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilLaunchMethod"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:hint="@string/launch_method"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+            app:endIconMode="dropdown_menu">
+
+            <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                android:id="@+id/etLaunchMethod"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <EditText
+            android:id="@+id/etTrainerPilotName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/trainer_pilot"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            android:id="@+id/tvDurationLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/duration" />
+
+        <TextView
+            android:id="@+id/tvDuration"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0 min" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/save_button"
+            android:layout_marginTop="20dp" />
+    </LinearLayout>
+
+</ScrollView>
